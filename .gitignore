@@ -1,0 +1,44 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Local Kubernetes configuration
+.kube/
+kubeconfig
+kubeconfig.yaml
+kubeconfig.yml
+
+# Secrets and certificates
+*.pem
+*.key
+*.p12
+
+# Temporary files and logs
+*.log
+*.tmp
+tmp/
